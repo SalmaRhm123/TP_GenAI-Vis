@@ -1,6 +1,6 @@
 # Travaux pratiques — IA générative Visuelle
 
-Nous étudions les principales familles de modèles génératifs visuels, de l’estimation de distributions à la génération d’images par réseaux de neurones. Les cinq TP relient formulation probabiliste, apprentissage, échantillonnage et analyse des résultats.
+Nous étudions les principales familles de modèles génératifs visuels, de l’estimation de distributions à la génération d’images par réseaux de neurones. Les sept TP relient formulation probabiliste, apprentissage, échantillonnage et analyse des résultats.
 
 ## TP1 — Introduction aux modèles génératifs
 
@@ -39,6 +39,18 @@ Nous implémentons le calendrier linéaire de bruit, le processus direct et un U
 Nous comparons l’échantillonnage DDPM et DDIM sur MNIST en faisant varier le nombre d’étapes et le paramètre η. Nous étudions le déterminisme, l’interpolation sphérique et l’inversion DDIM, puis le lien entre prédiction du bruit et score par denoising score matching sur des données 2D et des images. Enfin, nous comparons la SDE inverse, l’ODE de probabilité et un schéma prédicteur–correcteur à budget égal d’évaluations du réseau.
 
 [Consulter le notebook TP5](TP5/TP_DDIM_Score_Based.ipynb)
+
+## TP6 — Diffusion 3D contre GAN 3D sous contraintes de calcul
+
+Nous préparons des chaises de ModelNet10 sous forme de grilles de voxels, puis comparons un GAN 3D avec perte hinge et normalisation spectrale à un U-Net de diffusion 3D entraîné par DDPM et échantillonné par DDIM. Un même budget de calcul permet d’étudier la qualité, la diversité, les risques de mémorisation et le coût de génération. L’évaluation utilise la distance de Chamfer, le MMD, la couverture et le 1-NNA, avec des checkpoints à 30, 60 et 120 minutes.
+
+[Consulter le notebook TP6](TP6/TP6.ipynb)
+
+## TP7 — Diffusion latente et génération texte-image
+
+Nous construisons un mini-modèle texte-image sur Fashion-MNIST en associant un VAE convolutionnel, des embeddings CLIP gelés et un U-Net latent conditionné par cross-attention. Nous étudions la reconstruction, la normalisation des latents et le Classifier-Free Guidance, puis mesurons la conformité aux classes demandées avec un classifieur indépendant. L’exploration de Stable Diffusion 1.5 complète ces expériences par la variation des paramètres de génération et la comparaison de prompts en anglais, en français et en arabe.
+
+[Consulter le notebook TP7](TP7/TP7.ipynb)
 
 ## Auteurs
 

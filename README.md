@@ -1,6 +1,6 @@
 # Travaux pratiques — IA générative Visuelle
 
-Nous étudions les principales familles de modèles génératifs visuels, de l’estimation de distributions à la génération d’images par réseaux de neurones. Les sept TP relient formulation probabiliste, apprentissage, échantillonnage et analyse des résultats.
+Nous étudions les principales familles de modèles génératifs visuels, de l’estimation de distributions à la génération d’images par réseaux de neurones. Les sept TP relient formulation probabiliste, apprentissage, échantillonnage et analyse des resultats.
 
 ## TP1 — Introduction aux modèles génératifs
 
